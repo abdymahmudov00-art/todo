@@ -1,0 +1,116 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+a {
+  text-decoration: none;
+}
+
+button {
+  border: none;
+  cursor: pointer;
+}
+input {
+  border: none;
+  outline: none;
+}
+.container {
+  max-width: 1240px;
+  width: 100%;
+  margin-inline: auto;
+  padding: 0 20px;
+}
+body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: aquamarine;
+  transition: 0.5s;
+}
+.mode{
+    margin-top: 100px;
+    font-size:20px;
+    padding: 10px 20px;
+    border-radius: 5px;
+    color: #ffffff;
+    background-color: #2a6ee5;
+}
+.todo{
+    width: 450px;
+    background-color: white;
+    margin-top: 80px;
+    border-radius: 20px; 
+    height: 450px;
+    padding: 20px;
+    transition: 0.5s;
+}
+.todo h1{
+    text-align: center;
+    margin-bottom: 20px;
+    transition: 0.5s;
+}
+.add{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    transition: 0.5s;
+}
+.add input{
+    border: 2px solid #2a6ee5;
+    padding: 5px 10px;
+    width: 45%;
+    border-radius: 5px;
+    font-size: 18px;
+}
+.add button{
+    background-color: #2a6ee5;
+    border-radius: 5px;
+    border: 2px solid #2a6ee5;
+    padding: 5px 10px;
+    color: #ffffff;
+    font-size: 18px;
+}
+
+.list{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 20px;
+    max-height: 300px;
+    overflow-y:scroll ;
+    padding-right: 10px;
+}
+.list::-webkit-scrollbar{
+    background-color: rgb(167, 180, 142);
+    width: 8px;
+    border-radius: 4px;
+}
+
+.list::-webkit-scrollbar-thumb{
+    background-color: rgb(111, 134, 64);
+    width: 8px;
+    border-radius: 4px;
+}
+
+.card{
+    background-color: #2a6fe585;
+    border-radius: 10px;
+    padding: 10px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: none;
+}
+.card h2{
+    color: #ffffff;
+}
+.del{
+    padding: 5px 10px;
+    font-size: 18px;
+    background-color:rgba(255, 0, 0, 0.282);
+    color: #ffffff;
+    border-radius:3px ;
+}
